@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T15:27:43+00:00",
+ "generatedAt": "2026-11-30T17:17:45+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -178,9 +178,9 @@
    "item": "FX-LFX-003-ACF",
    "description": "3ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 114.0,
+   "onHand": 110.0,
    "committed": 0.0,
-   "available": 114.0
+   "available": 110.0
   },
   {
    "item": "FX-LFX-003-ACF",
@@ -202,9 +202,9 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 64.0,
-   "committed": 5.0,
-   "available": 59.0
+   "onHand": 44.0,
+   "committed": 1.0,
+   "available": 43.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -218,17 +218,17 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 38.0,
-   "committed": 10.0,
-   "available": 28.0
+   "onHand": 37.0,
+   "committed": 12.0,
+   "available": 25.0
   },
   {
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 63.0,
+   "onHand": 56.0,
    "committed": 0.0,
-   "available": 63.0
+   "available": 56.0
   },
   {
    "item": "FX-LFX-009-ACF",
