@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T17:17:45+00:00",
+ "generatedAt": "2026-12-02T00:10:58+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -58,9 +58,9 @@
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 88.0,
-   "committed": 1.0,
-   "available": 87.0
+   "onHand": 83.0,
+   "committed": 0.0,
+   "available": 83.0
   },
   {
    "item": "FX-FFF-002-ACF",
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 194.0,
-   "committed": 4.0,
-   "available": 190.0
+   "onHand": 184.0,
+   "committed": 8.0,
+   "available": 176.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -170,9 +170,9 @@
    "item": "FX-FFF-009-APJ",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 106.0,
+   "onHand": 105.0,
    "committed": 0.0,
-   "available": 106.0
+   "available": 105.0
   },
   {
    "item": "FX-LFX-003-ACF",
@@ -202,33 +202,33 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 44.0,
-   "committed": 1.0,
-   "available": 43.0
+   "onHand": 12.0,
+   "committed": 0.0,
+   "available": 12.0
   },
   {
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Northern Depot",
-   "onHand": 9.0,
+   "onHand": 7.0,
    "committed": 0.0,
-   "available": 9.0
+   "available": 7.0
   },
   {
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 37.0,
-   "committed": 12.0,
-   "available": 25.0
+   "onHand": 35.0,
+   "committed": 16.0,
+   "available": 19.0
   },
   {
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 56.0,
+   "onHand": 52.0,
    "committed": 0.0,
-   "available": 56.0
+   "available": 52.0
   },
   {
    "item": "FX-LFX-009-ACF",
