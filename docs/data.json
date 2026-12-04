@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T05:27:12+00:00",
+ "generatedAt": "2026-12-04T06:14:48+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -58,9 +58,9 @@
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 82.0,
-   "committed": 5.0,
-   "available": 77.0
+   "onHand": 76.0,
+   "committed": 0.0,
+   "available": 76.0
   },
   {
    "item": "FX-FFF-002-ACF",
@@ -107,8 +107,8 @@
    "description": "3ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
    "onHand": 111.0,
-   "committed": 0.0,
-   "available": 111.0
+   "committed": 5.0,
+   "available": 106.0
   },
   {
    "item": "FX-FFF-006-ACF",
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 173.0,
-   "committed": 10.0,
-   "available": 163.0
+   "onHand": 473.0,
+   "committed": 15.0,
+   "available": 458.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -178,8 +178,8 @@
    "item": "FX-LFX-003-ACF",
    "description": "3ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 108.0,
-   "committed": 2.0,
+   "onHand": 106.0,
+   "committed": 0.0,
    "available": 106.0
   },
   {
@@ -202,9 +202,9 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 12.0,
-   "committed": 0.0,
-   "available": 12.0
+   "onHand": 11.0,
+   "committed": 2.0,
+   "available": 9.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -226,9 +226,9 @@
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 51.0,
+   "onHand": 49.0,
    "committed": 0.0,
-   "available": 51.0
+   "available": 49.0
   },
   {
    "item": "FX-LFX-009-ACF",
