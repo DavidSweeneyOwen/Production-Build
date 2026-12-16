@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:09:58+00:00",
+ "generatedAt": "2026-12-16T01:27:37+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -58,16 +58,16 @@
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 89.0,
+   "onHand": 87.0,
    "committed": 0.0,
-   "available": 89.0
+   "available": 87.0
   },
   {
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Northern Depot",
-   "onHand": 12.0,
-   "committed": 4.0,
+   "onHand": 8.0,
+   "committed": 0.0,
    "available": 8.0
   },
   {
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 472.0,
-   "committed": 15.0,
-   "available": 457.0
+   "onHand": 655.0,
+   "committed": 13.0,
+   "available": 642.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -170,9 +170,9 @@
    "item": "FX-FFF-009-APJ",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 86.0,
-   "committed": 10.0,
-   "available": 76.0
+   "onHand": 75.0,
+   "committed": 0.0,
+   "available": 75.0
   },
   {
    "item": "FX-LFX-003-ACF",
@@ -203,16 +203,16 @@
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
    "onHand": 98.0,
-   "committed": 0.0,
-   "available": 98.0
+   "committed": 7.0,
+   "available": 91.0
   },
   {
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Northern Depot",
    "onHand": 1.0,
-   "committed": 0.0,
-   "available": 1.0
+   "committed": 1.0,
+   "available": 0.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -227,8 +227,8 @@
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
    "onHand": 30.0,
-   "committed": 0.0,
-   "available": 30.0
+   "committed": 4.0,
+   "available": 26.0
   },
   {
    "item": "FX-LFX-009-ACF",
