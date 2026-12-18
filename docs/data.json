@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:51:25+00:00",
+ "generatedAt": "2026-12-18T11:31:57+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -58,9 +58,9 @@
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 87.0,
+   "onHand": 77.0,
    "committed": 0.0,
-   "available": 87.0
+   "available": 77.0
   },
   {
    "item": "FX-FFF-002-ACF",
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 591.0,
-   "committed": 59.0,
-   "available": 532.0
+   "onHand": 570.0,
+   "committed": 41.0,
+   "available": 529.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -170,9 +170,9 @@
    "item": "FX-FFF-009-APJ",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 75.0,
+   "onHand": 72.0,
    "committed": 20.0,
-   "available": 55.0
+   "available": 52.0
   },
   {
    "item": "FX-LFX-003-ACF",
@@ -202,9 +202,9 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 187.0,
-   "committed": 1.0,
-   "available": 186.0
+   "onHand": 185.0,
+   "committed": 70.0,
+   "available": 115.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -226,8 +226,8 @@
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 25.0,
-   "committed": 3.0,
+   "onHand": 22.0,
+   "committed": 0.0,
    "available": 22.0
   },
   {
