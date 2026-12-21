@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:31:57+00:00",
+ "generatedAt": "2026-12-21T13:26:09+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -58,9 +58,9 @@
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 77.0,
+   "onHand": 80.0,
    "committed": 0.0,
-   "available": 77.0
+   "available": 80.0
   },
   {
    "item": "FX-FFF-002-ACF",
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 570.0,
-   "committed": 41.0,
-   "available": 529.0
+   "onHand": 545.0,
+   "committed": 46.0,
+   "available": 499.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -170,8 +170,8 @@
    "item": "FX-FFF-009-APJ",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 72.0,
-   "committed": 20.0,
+   "onHand": 52.0,
+   "committed": 0.0,
    "available": 52.0
   },
   {
@@ -202,9 +202,9 @@
    "item": "FX-LFX-006-ACF",
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 185.0,
-   "committed": 70.0,
-   "available": 115.0
+   "onHand": 184.0,
+   "committed": 0.0,
+   "available": 184.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -226,9 +226,9 @@
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
-   "onHand": 22.0,
+   "onHand": 21.0,
    "committed": 0.0,
-   "available": 22.0
+   "available": 21.0
   },
   {
    "item": "FX-LFX-009-ACF",
@@ -242,8 +242,8 @@
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 29.0,
-   "committed": 1.0,
+   "onHand": 28.0,
+   "committed": 0.0,
    "available": 28.0
   },
   {
