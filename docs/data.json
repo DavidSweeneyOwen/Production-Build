@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:35:28+00:00",
+ "generatedAt": "2026-12-24T12:43:21+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -18,9 +18,9 @@
    "item": "3FFFKM-COM",
    "description": "3ltr Fluorine Free Foam Fire Extinguisher - Commander Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 588.0,
+   "onHand": 490.0,
    "committed": 0.0,
-   "available": 588.0
+   "available": 490.0
   },
   {
    "item": "6FFFKM-COM",
@@ -42,24 +42,24 @@
    "item": "9FFFKM-COM",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher - Commander Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 445.0,
+   "onHand": 457.0,
    "committed": 0.0,
-   "available": 445.0
+   "available": 457.0
   },
   {
    "item": "CX-LFX-006-ASS",
    "description": "6ltr LFX Stainless Steel Fire Extinguisher - Contempo Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 22.0,
+   "onHand": 14.0,
    "committed": 0.0,
-   "available": 22.0
+   "available": 14.0
   },
   {
    "item": "FX-FFF-002-ACF",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher CommanderEDGE",
    "location": "Checkfire Unit 19",
-   "onHand": 80.0,
-   "committed": 2.0,
+   "onHand": 78.0,
+   "committed": 0.0,
    "available": 78.0
   },
   {
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 502.0,
-   "committed": 20.0,
-   "available": 482.0
+   "onHand": 472.0,
+   "committed": 90.0,
+   "available": 382.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -203,8 +203,8 @@
    "description": "6ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "Checkfire Unit 19",
    "onHand": 181.0,
-   "committed": 0.0,
-   "available": 181.0
+   "committed": 2.0,
+   "available": 179.0
   },
   {
    "item": "FX-LFX-006-ACF",
@@ -242,9 +242,9 @@
    "item": "FX-LFX-009-ACF",
    "description": "9ltr LFX Fire Extinguisher - CommanderEDGE Made By CF (Metal Valve)",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 28.0,
+   "onHand": 29.0,
    "committed": 0.0,
-   "available": 28.0
+   "available": 29.0
   },
   {
    "item": "LFXEXTINGUISHER",
