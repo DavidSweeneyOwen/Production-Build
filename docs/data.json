@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:50:51+00:00",
+ "generatedAt": "2026-12-30T13:03:27+00:00",
  "locations": [
   "Checkfire Unit 19",
   "Northern Depot",
@@ -74,9 +74,9 @@
    "item": "FX-FFF-002-APJ",
    "description": "2ltr Fluorine Free Foam Fire Extinguisher PJ Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 10.0,
-   "committed": 6.0,
-   "available": 4.0
+   "onHand": 0.0,
+   "committed": 0.0,
+   "available": 0.0
   },
   {
    "item": "FX-FFF-003-ACF",
@@ -106,9 +106,9 @@
    "item": "FX-FFF-003-APJ",
    "description": "3ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 89.0,
+   "onHand": 0.0,
    "committed": 0.0,
-   "available": 89.0
+   "available": 0.0
   },
   {
    "item": "FX-FFF-006-ACF",
@@ -138,9 +138,9 @@
    "item": "FX-FFF-006-APJ",
    "description": "6ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 472.0,
-   "committed": 90.0,
-   "available": 382.0
+   "onHand": 0.0,
+   "committed": 0.0,
+   "available": 0.0
   },
   {
    "item": "FX-FFF-009-ACF",
@@ -170,9 +170,9 @@
    "item": "FX-FFF-009-APJ",
    "description": "9ltr Fluorine Free Foam Fire Extinguisher PJ Fire Branded",
    "location": "PJ Fire Main Warehouse",
-   "onHand": 52.0,
+   "onHand": 0.0,
    "committed": 0.0,
-   "available": 52.0
+   "available": 0.0
   },
   {
    "item": "FX-LFX-003-ACF",
